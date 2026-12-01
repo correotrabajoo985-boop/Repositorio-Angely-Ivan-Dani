@@ -1,7 +1,7 @@
 # Inventario y Valoración de Activos (Análisis CIA) — TiendaLocal
 
 **Módulo:** Puesta en Producción Segura  
-**Autores:** Ángel, Iván y Daniel  
+**Autores:** Angely, Iván y Daniel  
 **Escenario analizado:** TiendaLocal (Comercio electrónico artesanal)  
 
 ---
